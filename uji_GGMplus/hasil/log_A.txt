@@ -1,0 +1,7 @@
+RMS komponen pendek (sisa penghalusan sigma 4,5 km): 1.6 mGal; SD total 26.0
+
+(A) profil lama vs GGMplus (bujur digeser maks 0,15 der; ujung selatan dan level bebas)
+GRV1: RMS 7.1 mGal (rentang 97), r=0.98, lon 111.00, lintang selatan -7.49, beda level +4
+GRV2: RMS 2.9 mGal (rentang 80), r=0.99, lon 111.55, lintang selatan -7.51, beda level +4
+GRV3: RMS 4.4 mGal (rentang 58), r=0.95, lon 111.68, lintang selatan -7.42, beda level +7
+GRV4: RMS 9.1 mGal (rentang 77), r=0.93, lon 112.16, lintang selatan -7.49, beda level +6

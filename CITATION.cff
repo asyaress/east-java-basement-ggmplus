@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite this archive and the related article."
+title: "Predicting basement depth from GGMplus gravity in the North East Java Basin: scripts and result logs"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - given-names: Supriyanto
+    family-names: Supriyanto
+    affiliation: "Department of Physics, Universitas Mulawarman"
+  - given-names: Muhammad Ibadurrahman Arrasyid
+    family-names: Supriyanto
+    affiliation: "Department of Informatics, Universitas Mulawarman"
+  - given-names: Chalsi Mala
+    family-names: Sari
+    affiliation: "Department of Civil Engineering, Universitas Mulawarman"
+  - given-names: Athasyahri Syawal
+    family-names: Fahrezy
+    affiliation: "Department of Informatics, Universitas Mulawarman"
+keywords: [GGMplus, Bouguer gravity, basement depth, spatial cross-validation, gravity inversion, density contrast, Kendeng, North East Java Basin]

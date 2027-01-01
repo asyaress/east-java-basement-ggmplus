@@ -1,0 +1,461 @@
+tapis Gauss 4.0 km, geser peta [0, 0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              1.0  1.1  0.9  1.4  1.2 | 1.13 | 0.81 | +0.3 +0.1 +0.0 -0.8 +0.4
+  Bouguer+lintang           1.0  1.1  0.9  1.4  1.2 | 1.13 | 0.81 | +0.4 +0.1 +0.0 -0.8 +0.5
+  inversi level             1.1  1.6  1.8  1.7  2.0 | 1.66 | 0.73 | -0.2 +0.1 +0.3 -0.9 +0.6
+  inversi level+tren        1.5  2.0  2.4  2.0  2.7 | 2.15 | 0.69 | +0.1 -0.3 +0.1 -1.1 +1.2
+  inversi level halus       0.9  1.0  0.8  1.4  1.5 | 1.14 | 0.83 | -0.0 -0.0 +0.1 -0.9 +0.4
+  inversi level+tren halus  1.2  1.1  1.3  1.5  1.8 | 1.41 | 0.77 | +0.5 -0.4 +0.1 -1.0 +1.1
+  inversi level+orde2       1.4  1.9  2.3  1.8  2.8 | 2.09 | 0.72 | -0.6 +0.2 +0.5 -0.8 +1.2
+  inversi level+orde2 halus  1.0  1.2  1.2  1.4  2.0 | 1.37 | 0.80 | -0.3 -0.0 +0.3 -0.8 +0.9
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer 2..46 mGal, r dalam blok (Bouguer, kedalaman) -0.70
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -21..53 mGal, r dalam blok (Bouguer, kedalaman) -0.74
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -22..50 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -31..52 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.9 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 1.5 km, geser peta [0, 0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 11.0 dari 24.7 mGal (varians terjelaskan 80%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 8.0 dari 9.6 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 7.2 dari 9.1 mGal (varians terjelaskan 37%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              1.0  1.1  0.9  1.4  1.2 | 1.12 | 0.82 | +0.3 +0.1 +0.0 -0.8 +0.4
+  Bouguer+lintang           1.0  1.1  0.9  1.4  1.1 | 1.12 | 0.81 | +0.3 +0.1 +0.0 -0.8 +0.5
+  inversi level             1.1  1.5  1.7  1.7  2.2 | 1.67 | 0.75 | -0.3 +0.0 +0.2 -1.0 +0.3
+  inversi level+tren        1.5  1.9  2.3  2.0  2.7 | 2.12 | 0.69 | +0.2 -0.3 +0.1 -1.2 +1.1
+  inversi level halus       0.9  1.0  0.9  1.3  1.5 | 1.14 | 0.83 | -0.1 -0.1 +0.1 -0.8 +0.4
+  inversi level+tren halus  1.3  1.1  1.3  1.5  1.8 | 1.42 | 0.77 | +0.6 -0.4 +0.0 -1.0 +1.0
+  inversi level+orde2       1.3  1.8  2.3  1.8  2.8 | 2.07 | 0.72 | -0.6 +0.0 +0.5 -0.9 +0.9
+  inversi level+orde2 halus  1.0  1.2  1.2  1.4  1.9 | 1.38 | 0.80 | -0.3 -0.1 +0.3 -0.8 +0.8
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer 2..48 mGal, r dalam blok (Bouguer, kedalaman) -0.70
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -23..54 mGal, r dalam blok (Bouguer, kedalaman) -0.75
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -39..57 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -24..50 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -32..53 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 6.05 -0.0654*Bouguer (km, mGal); rentang Bouguer latih -40..58 mGal; galat uji silang P5..P95 -2.0..+1.8 km
+    rendahan GRV1: Bouguer -43 mGal -> 8.9 km
+    rendahan GRV2: Bouguer -43 mGal -> 8.9 km
+    rendahan GRV3: Bouguer -9 mGal -> 6.7 km
+    rendahan GRV4: Bouguer -31 mGal -> 8.1 km
+tapis Gauss 8.0 km, geser peta [0, 0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.83
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 9.3 dari 22.2 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 6.3 dari 7.4 mGal (varians terjelaskan 28%)
+  maju 3D, regional=level+orde2: kontras 150 kg/m3, lam 1000.0 km, sisa 5.7 dari 7.0 mGal (varians terjelaskan 35%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              1.1  1.2  0.9  1.4  1.2 | 1.16 | 0.80 | +0.4 +0.1 -0.0 -0.8 +0.4
+  Bouguer+lintang           1.1  1.2  0.9  1.4  1.2 | 1.16 | 0.80 | +0.5 +0.1 -0.0 -0.8 +0.5
+  inversi level             1.2  1.6  1.9  1.6  1.9 | 1.64 | 0.73 | -0.2 +0.2 +0.3 -0.9 +0.6
+  inversi level+tren        1.5  2.2  2.5  2.0  2.7 | 2.21 | 0.70 | -0.2 -0.3 +0.1 -1.0 +1.2
+  inversi level halus       0.9  1.0  0.8  1.4  1.4 | 1.13 | 0.83 | +0.0 +0.0 +0.1 -0.8 +0.5
+  inversi level+tren halus  1.2  1.2  1.2  1.5  1.8 | 1.40 | 0.77 | +0.5 -0.4 +0.1 -0.9 +1.1
+  inversi level+orde2       1.2  1.7  2.2  1.9  2.4 | 1.95 | 0.73 | -0.7 +0.3 +0.6 -0.8 +1.1
+  inversi level+orde2 halus  0.9  1.2  1.0  1.4  1.8 | 1.28 | 0.80 | -0.3 +0.1 +0.3 -0.8 +0.9
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer 3..42 mGal, r dalam blok (Bouguer, kedalaman) -0.65
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -16..52 mGal, r dalam blok (Bouguer, kedalaman) -0.71
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -29..53 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -17..48 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -28..51 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 6.20 -0.0715*Bouguer (km, mGal); rentang Bouguer latih -30..54 mGal; galat uji silang P5..P95 -2.0..+1.9 km
+    rendahan GRV1: Bouguer -33 mGal -> 8.6 km
+    rendahan GRV2: Bouguer -31 mGal -> 8.4 km
+    rendahan GRV3: Bouguer -6 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -21 mGal -> 7.7 km
+tapis Gauss 4.0 km, geser peta [3.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.0 mGal (varians terjelaskan 81%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.7 dari 9.2 mGal (varians terjelaskan 29%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.9 dari 8.7 mGal (varians terjelaskan 37%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.9  2.4  2.2  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.29 | 0.78 | +1.3 +0.2 +0.0 -0.2 -0.4
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.33 | 0.73 | +0.4 +0.6 -0.0 -0.7 -0.1
+  Bouguer saja              1.0  1.1  0.9  1.4  1.1 | 1.12 | 0.82 | +0.3 +0.2 -0.1 -0.7 +0.4
+  Bouguer+lintang           1.0  1.1  0.9  1.4  1.1 | 1.12 | 0.82 | +0.4 +0.2 -0.1 -0.7 +0.4
+  inversi level             1.2  1.5  1.8  1.7  2.0 | 1.66 | 0.74 | -0.2 +0.1 +0.2 -0.8 +0.6
+  inversi level+tren        1.6  2.0  2.4  2.0  2.6 | 2.16 | 0.69 | +0.1 -0.3 -0.0 -1.0 +1.1
+  inversi level halus       0.9  1.0  0.8  1.3  1.4 | 1.12 | 0.84 | -0.0 +0.0 +0.0 -0.8 +0.4
+  inversi level+tren halus  1.3  1.2  1.3  1.4  1.8 | 1.43 | 0.77 | +0.6 -0.3 -0.0 -0.9 +1.0
+  inversi level+orde2       1.5  1.9  2.3  1.8  2.6 | 2.06 | 0.72 | -0.8 +0.1 +0.4 -0.7 +1.0
+  inversi level+orde2 halus  1.1  1.3  1.2  1.3  1.7 | 1.34 | 0.81 | -0.4 +0.0 +0.3 -0.7 +0.7
+  blok 1: n=1224, seismik rata-rata 3.9 km, Bouguer 1..46 mGal, r dalam blok (Bouguer, kedalaman) -0.64
+  blok 2: n=1219, seismik rata-rata 4.1 km, Bouguer -19..53 mGal, r dalam blok (Bouguer, kedalaman) -0.75
+  blok 3: n=1226, seismik rata-rata 5.0 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1244, seismik rata-rata 5.5 km, Bouguer -24..50 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1237, seismik rata-rata 5.4 km, Bouguer -31..52 mGal, r dalam blok (Bouguer, kedalaman) -0.87
+  regresi: kedalaman = 6.11 -0.0675*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.7 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [-3.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.83
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.5 dari 24.2 mGal (varians terjelaskan 81%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.4 dari 8.9 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 150 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.4 mGal (varians terjelaskan 36%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.9  2.3  2.3  1.6 | 1.98 | -0.34 | +1.1 +0.8 -0.3 -0.9 -0.6
+  seismik terdekat          2.2  0.7  0.8  0.8  1.2 | 1.25 | 0.79 | +1.3 +0.1 +0.0 -0.3 -0.2
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.36 | 0.71 | +0.4 +0.5 +0.0 -0.8 -0.1
+  Bouguer saja              1.0  1.1  0.9  1.4  1.2 | 1.14 | 0.81 | +0.3 +0.1 +0.0 -0.8 +0.5
+  Bouguer+lintang           0.9  1.1  0.9  1.5  1.2 | 1.15 | 0.80 | +0.3 +0.1 -0.0 -0.9 +0.6
+  inversi level             1.1  1.7  1.8  1.7  2.1 | 1.70 | 0.73 | -0.3 +0.2 +0.3 -1.0 +0.6
+  inversi level+tren        1.4  2.1  2.4  2.0  2.7 | 2.18 | 0.68 | +0.0 -0.2 +0.1 -1.2 +1.2
+  inversi level halus       0.8  1.0  0.8  1.4  1.5 | 1.16 | 0.82 | -0.1 -0.0 +0.1 -0.9 +0.5
+  inversi level+tren halus  1.2  1.1  1.2  1.6  1.8 | 1.41 | 0.77 | +0.5 -0.3 +0.0 -1.1 +1.1
+  inversi level+orde2       1.3  1.9  2.4  1.9  3.0 | 2.16 | 0.70 | -0.6 +0.2 +0.5 -1.0 +1.5
+  inversi level+orde2 halus  0.9  1.1  1.2  1.5  2.2 | 1.44 | 0.78 | -0.2 -0.0 +0.3 -0.9 +1.1
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer 3..46 mGal, r dalam blok (Bouguer, kedalaman) -0.73
+  blok 2: n=1177, seismik rata-rata 4.1 km, Bouguer -25..54 mGal, r dalam blok (Bouguer, kedalaman) -0.75
+  blok 3: n=1208, seismik rata-rata 5.0 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1198, seismik rata-rata 5.5 km, Bouguer -19..49 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1206, seismik rata-rata 5.3 km, Bouguer -31..52 mGal, r dalam blok (Bouguer, kedalaman) -0.84
+  regresi: kedalaman = 6.07 -0.0660*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.9 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.7 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.7 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 7.9 km
+tapis Gauss 4.0 km, geser peta [0.0, 3.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.83
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.5 dari 23.7 mGal (varians terjelaskan 80%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.3 dari 8.6 mGal (varians terjelaskan 28%)
+  maju 3D, regional=level+orde2: kontras 150 kg/m3, lam 1000.0 km, sisa 5.8 dari 7.6 mGal (varians terjelaskan 41%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.8  1.8  2.3  2.3  1.7 | 1.99 | -0.36 | +1.2 +0.8 -0.2 -1.0 -0.7
+  seismik terdekat          2.1  0.7  0.7  0.9  1.1 | 1.22 | 0.80 | +1.2 +0.0 +0.0 -0.3 -0.0
+  lintang saja              1.2  1.5  1.2  1.5  1.2 | 1.34 | 0.72 | +0.3 +0.4 +0.1 -0.8 -0.1
+  Bouguer saja              1.0  1.1  0.9  1.5  1.2 | 1.15 | 0.81 | +0.3 +0.1 +0.0 -0.9 +0.5
+  Bouguer+lintang           1.0  1.1  0.9  1.5  1.3 | 1.16 | 0.80 | +0.4 +0.1 -0.0 -0.9 +0.6
+  inversi level             1.2  1.4  1.8  1.9  2.1 | 1.70 | 0.72 | -0.2 +0.1 +0.3 -1.0 +0.7
+  inversi level+tren        2.2  2.2  2.7  2.3  2.7 | 2.45 | 0.65 | +0.5 -0.5 -0.3 -1.3 +1.3
+  inversi level halus       0.9  1.0  0.8  1.4  1.5 | 1.16 | 0.82 | -0.0 -0.1 +0.1 -0.9 +0.5
+  inversi level+tren halus  1.8  1.1  1.5  1.7  1.9 | 1.63 | 0.72 | +0.9 -0.6 -0.1 -1.1 +1.2
+  inversi level+orde2       1.3  1.7  2.1  1.9  2.6 | 1.99 | 0.72 | -0.4 +0.2 +0.4 -0.8 +1.3
+  inversi level+orde2 halus  0.9  1.1  1.0  1.4  1.7 | 1.26 | 0.81 | -0.1 -0.0 +0.2 -0.8 +0.9
+  blok 1: n=1166, seismik rata-rata 3.9 km, Bouguer 7..46 mGal, r dalam blok (Bouguer, kedalaman) -0.68
+  blok 2: n=1105, seismik rata-rata 4.2 km, Bouguer -20..53 mGal, r dalam blok (Bouguer, kedalaman) -0.75
+  blok 3: n=1202, seismik rata-rata 5.0 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.94
+  blok 4: n=1155, seismik rata-rata 5.6 km, Bouguer -24..50 mGal, r dalam blok (Bouguer, kedalaman) -0.83
+  blok 5: n=1229, seismik rata-rata 5.4 km, Bouguer -28..50 mGal, r dalam blok (Bouguer, kedalaman) -0.82
+  regresi: kedalaman = 6.21 -0.0675*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.9 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.9 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.9 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.8 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.1 km
+tapis Gauss 4.0 km, geser peta [0.0, -3.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.83
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.9 dari 24.3 mGal (varians terjelaskan 80%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 8.3 dari 9.7 mGal (varians terjelaskan 27%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 7.9 dari 9.5 mGal (varians terjelaskan 31%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.6  1.9  2.4  2.2  1.7 | 1.98 | -0.31 | +1.0 +0.8 -0.4 -0.8 -0.6
+  seismik terdekat          2.2  0.7  0.8  0.8  1.4 | 1.31 | 0.77 | +1.3 +0.2 +0.0 -0.3 -0.5
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.34 | 0.72 | +0.4 +0.6 -0.0 -0.7 -0.2
+  Bouguer saja              1.0  1.2  1.0  1.4  1.1 | 1.14 | 0.81 | +0.4 +0.2 -0.0 -0.8 +0.3
+  Bouguer+lintang           1.0  1.2  1.0  1.4  1.1 | 1.15 | 0.80 | +0.4 +0.2 -0.0 -0.8 +0.2
+  inversi level             1.2  1.8  1.9  1.6  2.0 | 1.71 | 0.72 | -0.2 +0.2 +0.3 -0.9 +0.4
+  inversi level+tren        1.5  2.1  2.3  2.0  2.6 | 2.15 | 0.67 | -0.1 -0.1 +0.2 -1.1 +0.9
+  inversi level halus       0.9  1.1  0.9  1.4  1.4 | 1.15 | 0.83 | +0.0 +0.1 +0.1 -0.8 +0.2
+  inversi level+tren halus  1.3  1.2  1.1  1.6  1.8 | 1.41 | 0.76 | +0.5 -0.2 +0.1 -1.0 +0.8
+  inversi level+orde2       1.5  2.0  2.4  2.0  2.9 | 2.21 | 0.69 | -1.1 +0.3 +0.6 -0.9 +1.1
+  inversi level+orde2 halus  1.1  1.3  1.2  1.5  2.2 | 1.52 | 0.78 | -0.8 +0.1 +0.3 -0.8 +0.8
+  blok 1: n=1250, seismik rata-rata 3.9 km, Bouguer -3..46 mGal, r dalam blok (Bouguer, kedalaman) -0.65
+  blok 2: n=1219, seismik rata-rata 4.1 km, Bouguer -23..54 mGal, r dalam blok (Bouguer, kedalaman) -0.72
+  blok 3: n=1244, seismik rata-rata 5.0 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.92
+  blok 4: n=1293, seismik rata-rata 5.4 km, Bouguer -20..49 mGal, r dalam blok (Bouguer, kedalaman) -0.86
+  blok 5: n=1268, seismik rata-rata 5.2 km, Bouguer -32..52 mGal, r dalam blok (Bouguer, kedalaman) -0.87
+  regresi: kedalaman = 5.97 -0.0657*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.1..+1.9 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.6 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.6 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.5 km
+    rendahan GRV4: Bouguer -28 mGal -> 7.8 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 3 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.8  2.3  1.9 | 2.04 | -0.30 | +1.2 -0.3 -0.9
+  seismik terdekat          1.5  0.9  1.5 | 1.31 | 0.80 | -0.8 -0.0 +0.3
+  lintang saja              1.4  1.3  1.3 | 1.36 | 0.71 | +0.4 -0.0 -0.4
+  Bouguer saja              1.1  1.1  1.1 | 1.09 | 0.82 | +0.2 -0.1 -0.1
+  Bouguer+lintang           1.1  1.1  1.1 | 1.10 | 0.82 | +0.2 -0.1 -0.0
+  inversi level             1.2  1.6  1.6 | 1.48 | 0.77 | -0.2 +0.1 -0.2
+  inversi level+tren        1.6  2.2  2.3 | 2.05 | 0.71 | -0.0 -0.2 +0.2
+  inversi level halus       1.0  1.0  1.2 | 1.07 | 0.85 | -0.2 -0.0 -0.3
+  inversi level+tren halus  1.2  1.3  1.5 | 1.33 | 0.79 | +0.2 -0.1 +0.1
+  inversi level+orde2       1.9  2.0  2.2 | 2.01 | 0.75 | -1.2 +0.4 -0.1
+  inversi level+orde2 halus  1.6  1.1  1.5 | 1.41 | 0.82 | -1.2 +0.2 -0.4
+  blok 1: n=1992, seismik rata-rata 4.0 km, Bouguer -7..51 mGal, r dalam blok (Bouguer, kedalaman) -0.61
+  blok 2: n=2001, seismik rata-rata 5.0 km, Bouguer -35..56 mGal, r dalam blok (Bouguer, kedalaman) -0.91
+  blok 3: n=2067, seismik rata-rata 5.3 km, Bouguer -30..50 mGal, r dalam blok (Bouguer, kedalaman) -0.80
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -1.9..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 8 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 2.1  0.9  1.9  2.3  2.4  2.3  1.7  1.7 | 1.98 | -0.41 | +1.5 +0.2 +1.0 +0.5 -1.1 -1.0 -0.1 -0.9
+  seismik terdekat          1.7  0.7  0.7  0.5  0.7  0.6  0.7  1.6 | 0.99 | 0.86 | +1.1 -0.4 +0.2 +0.2 -0.1 -0.2 +0.1 -1.1
+  lintang saja              1.4  1.4  1.3  1.2  1.3  1.6  1.1  1.4 | 1.34 | 0.72 | +0.8 -0.4 +0.8 +0.6 -0.6 -0.9 +0.0 -0.3
+  Bouguer saja              1.2  1.2  0.9  0.9  1.0  1.5  0.8  1.3 | 1.12 | 0.82 | +0.7 -0.5 +0.4 +0.5 -0.6 -0.9 +0.0 +0.4
+  Bouguer+lintang           1.2  1.1  0.9  0.9  1.1  1.5  0.8  1.3 | 1.12 | 0.82 | +0.7 -0.5 +0.3 +0.5 -0.6 -0.9 +0.0 +0.5
+  inversi level             1.0  1.5  1.8  1.9  2.1  2.1  1.8  2.4 | 1.87 | 0.69 | +0.1 -0.7 +0.5 +0.8 -0.4 -1.2 -0.1 +1.0
+  inversi level+tren        1.7  1.6  2.2  2.5  2.7  2.4  2.4  3.1 | 2.38 | 0.65 | +0.4 -0.9 -0.0 +0.5 -0.5 -1.3 -0.3 +1.6
+  inversi level halus       1.0  1.1  0.7  0.8  0.9  1.4  0.6  1.7 | 1.07 | 0.84 | +0.3 -0.7 +0.2 +0.5 -0.5 -0.9 -0.1 +0.4
+  inversi level+tren halus  1.4  1.1  1.0  1.1  1.2  1.5  0.9  1.9 | 1.29 | 0.79 | +0.8 -0.6 -0.1 +0.4 -0.5 -0.9 -0.2 +1.1
+  inversi level+orde2       1.5  1.4  2.3  2.4  2.5  2.2  2.5  3.0 | 2.29 | 0.66 | -0.5 -0.5 +0.4 +1.0 -0.1 -0.9 +0.1 +1.2
+  inversi level+orde2 halus  1.0  1.0  1.1  1.0  1.0  1.4  0.9  1.8 | 1.18 | 0.83 | -0.2 -0.4 +0.1 +0.6 -0.3 -0.8 -0.1 +0.4
+  blok 1: n=752, seismik rata-rata 3.4 km, Bouguer 1..47 mGal, r dalam blok (Bouguer, kedalaman) -0.76
+  blok 2: n=747, seismik rata-rata 4.6 km, Bouguer 8..41 mGal, r dalam blok (Bouguer, kedalaman) 0.21
+  blok 3: n=717, seismik rata-rata 3.9 km, Bouguer -19..53 mGal, r dalam blok (Bouguer, kedalaman) -0.86
+  blok 4: n=813, seismik rata-rata 4.4 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.95
+  blok 5: n=734, seismik rata-rata 5.7 km, Bouguer -36..54 mGal, r dalam blok (Bouguer, kedalaman) -0.92
+  blok 6: n=723, seismik rata-rata 5.7 km, Bouguer -19..48 mGal, r dalam blok (Bouguer, kedalaman) -0.83
+  blok 7: n=779, seismik rata-rata 4.9 km, Bouguer -12..49 mGal, r dalam blok (Bouguer, kedalaman) -0.87
+  blok 8: n=795, seismik rata-rata 5.6 km, Bouguer -32..52 mGal, r dalam blok (Bouguer, kedalaman) -0.84
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 0.85, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 400 kg/m3, lam 1000.0 km, sisa 10.5 dari 24.1 mGal (varians terjelaskan 81%)
+  maju 3D, regional=level+tren: kontras 200 kg/m3, lam 1000.0 km, sisa 7.4 dari 9.0 mGal (varians terjelaskan 31%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.6 dari 8.5 mGal (varians terjelaskan 39%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.4  1.6  2.0  1.9  1.4 | 1.69 | -0.33 | +0.9 +0.7 -0.2 -0.8 -0.6
+  seismik terdekat          1.8  0.6  0.6  0.7  1.1 | 1.07 | 0.78 | +1.1 +0.1 +0.0 -0.2 -0.3
+  lintang saja              1.0  1.3  1.0  1.3  1.1 | 1.14 | 0.72 | +0.3 +0.4 +0.0 -0.6 -0.1
+  Bouguer saja              0.8  1.0  0.8  1.2  1.0 | 0.96 | 0.81 | +0.3 +0.1 +0.0 -0.7 +0.4
+  Bouguer+lintang           0.8  0.9  0.8  1.2  1.0 | 0.96 | 0.81 | +0.3 +0.1 +0.0 -0.7 +0.4
+  inversi level             1.0  1.4  1.5  1.4  1.7 | 1.40 | 0.74 | -0.2 +0.1 +0.2 -0.8 +0.4
+  inversi level+tren        1.4  2.0  2.5  1.8  2.6 | 2.12 | 0.67 | +0.2 -0.3 +0.2 -1.0 +1.1
+  inversi level halus       0.7  0.9  0.7  1.2  1.2 | 0.97 | 0.83 | -0.0 -0.0 +0.1 -0.7 +0.3
+  inversi level+tren halus  1.2  1.0  1.3  1.3  1.7 | 1.31 | 0.75 | +0.6 -0.4 +0.1 -0.9 +1.0
+  inversi level+orde2       1.1  1.6  2.3  1.6  2.4 | 1.85 | 0.71 | -0.6 +0.2 +0.6 -0.7 +1.0
+  inversi level+orde2 halus  0.8  1.0  1.0  1.2  1.6 | 1.14 | 0.80 | -0.3 -0.0 +0.3 -0.7 +0.7
+  blok 1: n=1194, seismik rata-rata 3.3 km, Bouguer 2..46 mGal, r dalam blok (Bouguer, kedalaman) -0.70
+  blok 2: n=1173, seismik rata-rata 3.5 km, Bouguer -21..53 mGal, r dalam blok (Bouguer, kedalaman) -0.74
+  blok 3: n=1225, seismik rata-rata 4.3 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1252, seismik rata-rata 4.7 km, Bouguer -22..50 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 4.5 km, Bouguer -31..52 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 5.18 -0.0569*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -1.7..+1.6 km
+    rendahan GRV1: Bouguer -40 mGal -> 7.5 km
+    rendahan GRV2: Bouguer -40 mGal -> 7.4 km
+    rendahan GRV3: Bouguer -8 mGal -> 5.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 6.8 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.15, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 300 kg/m3, lam 1000.0 km, sisa 10.3 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 150 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.9  2.1  2.7  2.6  1.9 | 2.28 | -0.33 | +1.3 +0.9 -0.3 -1.0 -0.8
+  seismik terdekat          2.5  0.8  0.9  1.0  1.5 | 1.45 | 0.78 | +1.5 +0.1 +0.0 -0.3 -0.4
+  lintang saja              1.4  1.7  1.4  1.7  1.5 | 1.55 | 0.72 | +0.4 +0.6 +0.0 -0.8 -0.2
+  Bouguer saja              1.1  1.3  1.0  1.6  1.3 | 1.29 | 0.81 | +0.4 +0.2 +0.0 -0.9 +0.5
+  Bouguer+lintang           1.1  1.3  1.0  1.6  1.3 | 1.30 | 0.81 | +0.4 +0.1 +0.0 -0.9 +0.6
+  inversi level             1.3  1.7  1.8  1.9  2.0 | 1.77 | 0.75 | -0.3 +0.1 +0.2 -1.1 +0.5
+  inversi level+tren        1.7  2.1  2.3  2.4  2.6 | 2.22 | 0.69 | +0.0 -0.2 -0.1 -1.4 +1.1
+  inversi level halus       1.0  1.2  0.9  1.6  1.4 | 1.25 | 0.84 | -0.1 -0.0 +0.1 -1.0 +0.3
+  inversi level+tren halus  1.3  1.2  1.2  1.8  1.7 | 1.48 | 0.78 | +0.5 -0.3 -0.0 -1.2 +1.0
+  inversi level+orde2       1.5  2.0  2.2  2.1  2.7 | 2.14 | 0.72 | -0.7 +0.2 +0.3 -1.0 +1.2
+  inversi level+orde2 halus  1.0  1.3  1.1  1.6  1.9 | 1.45 | 0.81 | -0.3 +0.0 +0.2 -1.0 +0.8
+  blok 1: n=1194, seismik rata-rata 4.5 km, Bouguer 2..46 mGal, r dalam blok (Bouguer, kedalaman) -0.70
+  blok 2: n=1173, seismik rata-rata 4.7 km, Bouguer -21..53 mGal, r dalam blok (Bouguer, kedalaman) -0.74
+  blok 3: n=1225, seismik rata-rata 5.8 km, Bouguer -36..56 mGal, r dalam blok (Bouguer, kedalaman) -0.93
+  blok 4: n=1252, seismik rata-rata 6.3 km, Bouguer -22..50 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 6.1 km, Bouguer -31..52 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 7.00 -0.0770*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.3..+2.1 km
+    rendahan GRV1: Bouguer -40 mGal -> 10.1 km
+    rendahan GRV2: Bouguer -40 mGal -> 10.1 km
+    rendahan GRV3: Bouguer -8 mGal -> 7.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 9.2 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 10.0 km; korelasi Bouguer-kedalaman -0.83
+  maju 3D, regional=level: kontras 400 kg/m3, lam 1000.0 km, sisa 6.9 dari 10.3 mGal (varians terjelaskan 54%)
+  maju 3D, regional=level+tren: kontras 200 kg/m3, lam 1000.0 km, sisa 4.8 dari 5.7 mGal (varians terjelaskan 28%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 4.0 dari 5.0 mGal (varians terjelaskan 36%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              0.9  1.0  1.1  1.5  1.0 | 1.11 | 0.82 | -0.0 +0.3 +0.3 -0.8 +0.3
+  Bouguer+lintang           0.9  1.1  1.1  1.4  1.1 | 1.11 | 0.82 | +0.0 +0.3 +0.3 -0.8 +0.3
+  inversi level             1.1  1.5  1.9  1.7  2.0 | 1.67 | 0.77 | -0.4 +0.0 +0.4 -1.0 +0.6
+  inversi level+tren        3.1  2.0  2.4  2.1  2.6 | 2.48 | 0.52 | +2.4 -0.0 +0.3 -1.4 +1.5
+  inversi level halus       1.1  1.0  1.1  1.3  1.3 | 1.15 | 0.83 | +0.5 -0.0 +0.3 -0.8 +0.7
+  inversi level+tren halus  3.2  1.0  1.2  1.6  1.5 | 1.86 | 0.58 | +2.8 -0.2 +0.2 -1.0 +1.0
+  inversi level+orde2       1.9  1.7  2.2  1.8  2.2 | 1.99 | 0.70 | -1.5 -0.2 +0.5 -1.1 +0.1
+  inversi level+orde2 halus  1.2  1.1  1.0  1.4  1.2 | 1.20 | 0.82 | -0.9 -0.2 +0.2 -0.8 -0.1
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer -10..13 mGal, r dalam blok (Bouguer, kedalaman) -0.74
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -24..8 mGal, r dalam blok (Bouguer, kedalaman) -0.82
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -33..9 mGal, r dalam blok (Bouguer, kedalaman) -0.88
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -24..7 mGal, r dalam blok (Bouguer, kedalaman) -0.83
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -23..8 mGal, r dalam blok (Bouguer, kedalaman) -0.83
+  regresi: kedalaman = 4.16 -0.1563*Bouguer (km, mGal); rentang Bouguer latih -34..13 mGal; galat uji silang P5..P95 -2.0..+1.7 km
+    rendahan GRV1: Bouguer -34 mGal -> 9.4 km
+    rendahan GRV2: Bouguer -36 mGal -> 9.7 km
+    rendahan GRV3: Bouguer -15 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.6 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 20.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 400 kg/m3, lam 1000.0 km, sisa 9.6 dari 15.6 mGal (varians terjelaskan 62%)
+  maju 3D, regional=level+tren: kontras 200 kg/m3, lam 1000.0 km, sisa 6.5 dari 7.7 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 5.4 dari 6.9 mGal (varians terjelaskan 38%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              0.9  1.0  1.0  1.4  1.0 | 1.09 | 0.82 | +0.1 +0.2 +0.2 -0.8 +0.3
+  Bouguer+lintang           0.9  1.1  1.0  1.4  1.1 | 1.11 | 0.82 | +0.1 +0.3 +0.2 -0.8 +0.3
+  inversi level             1.2  1.5  1.9  1.7  2.0 | 1.70 | 0.75 | -0.6 +0.2 +0.5 -1.0 +0.6
+  inversi level+tren        3.2  1.8  2.5  2.1  2.9 | 2.56 | 0.54 | +2.4 +0.0 +0.3 -1.3 +1.9
+  inversi level halus       0.9  1.0  1.0  1.3  1.5 | 1.17 | 0.83 | +0.2 +0.1 +0.3 -0.8 +0.7
+  inversi level+tren halus  3.2  0.9  1.3  1.6  1.9 | 1.96 | 0.59 | +2.8 -0.1 +0.2 -1.0 +1.6
+  inversi level+orde2       2.0  1.8  2.4  1.9  2.3 | 2.09 | 0.69 | -1.7 -0.1 +0.6 -1.1 +0.3
+  inversi level+orde2 halus  1.5  1.1  1.1  1.5  1.4 | 1.33 | 0.81 | -1.3 -0.1 +0.3 -0.9 -0.0
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer -17..15 mGal, r dalam blok (Bouguer, kedalaman) -0.73
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -38..11 mGal, r dalam blok (Bouguer, kedalaman) -0.81
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -50..13 mGal, r dalam blok (Bouguer, kedalaman) -0.90
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -38..9 mGal, r dalam blok (Bouguer, kedalaman) -0.84
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -38..11 mGal, r dalam blok (Bouguer, kedalaman) -0.84
+  regresi: kedalaman = 4.02 -0.1040*Bouguer (km, mGal); rentang Bouguer latih -51..16 mGal; galat uji silang P5..P95 -2.0..+1.7 km
+    rendahan GRV1: Bouguer -52 mGal -> 9.4 km
+    rendahan GRV2: Bouguer -54 mGal -> 9.6 km
+    rendahan GRV3: Bouguer -26 mGal -> 6.7 km
+    rendahan GRV4: Bouguer -43 mGal -> 8.5 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 40.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 400 kg/m3, lam 1000.0 km, sisa 11.2 dari 20.5 mGal (varians terjelaskan 70%)
+  maju 3D, regional=level+tren: kontras 200 kg/m3, lam 1000.0 km, sisa 7.3 dari 8.8 mGal (varians terjelaskan 32%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.3 dari 8.0 mGal (varians terjelaskan 38%)
+  uji silang 5 blok (RMSE km tiap blok barat->timur | gabungan | r | bias tiap blok)
+  rata-rata                 1.7  1.8  2.4  2.3  1.7 | 1.99 | -0.33 | +1.1 +0.8 -0.3 -0.9 -0.7
+  seismik terdekat          2.2  0.7  0.8  0.8  1.3 | 1.26 | 0.78 | +1.3 +0.1 +0.0 -0.3 -0.3
+  lintang saja              1.2  1.5  1.2  1.5  1.3 | 1.35 | 0.72 | +0.4 +0.5 +0.0 -0.7 -0.1
+  Bouguer saja              0.9  1.1  0.9  1.4  1.0 | 1.09 | 0.82 | +0.2 +0.2 +0.2 -0.8 +0.3
+  Bouguer+lintang           0.9  1.1  1.0  1.4  1.0 | 1.11 | 0.82 | +0.2 +0.2 +0.2 -0.8 +0.3
+  inversi level             1.2  1.6  1.9  1.7  2.0 | 1.69 | 0.74 | -0.5 +0.2 +0.4 -1.0 +0.6
+  inversi level+tren        3.2  2.1  2.5  2.1  3.3 | 2.68 | 0.56 | +2.4 -0.1 +0.3 -1.2 +2.4
+  inversi level halus       0.9  1.0  0.9  1.4  1.6 | 1.18 | 0.82 | +0.0 +0.1 +0.2 -0.8 +0.8
+  inversi level+tren halus  3.1  1.1  1.3  1.6  2.5 | 2.05 | 0.60 | +2.8 -0.2 +0.2 -1.0 +2.1
+  inversi level+orde2       2.1  1.8  2.4  1.9  2.4 | 2.14 | 0.70 | -1.8 +0.1 +0.6 -1.0 +0.4
+  inversi level+orde2 halus  1.6  1.1  1.2  1.5  1.5 | 1.40 | 0.80 | -1.4 -0.1 +0.3 -0.9 +0.2
+  blok 1: n=1194, seismik rata-rata 3.9 km, Bouguer -28..13 mGal, r dalam blok (Bouguer, kedalaman) -0.71
+  blok 2: n=1173, seismik rata-rata 4.1 km, Bouguer -51..13 mGal, r dalam blok (Bouguer, kedalaman) -0.78
+  blok 3: n=1225, seismik rata-rata 5.0 km, Bouguer -66..16 mGal, r dalam blok (Bouguer, kedalaman) -0.92
+  blok 4: n=1252, seismik rata-rata 5.5 km, Bouguer -51..11 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  blok 5: n=1216, seismik rata-rata 5.3 km, Bouguer -53..13 mGal, r dalam blok (Bouguer, kedalaman) -0.85
+  regresi: kedalaman = 3.78 -0.0790*Bouguer (km, mGal); rentang Bouguer latih -67..16 mGal; galat uji silang P5..P95 -2.0..+1.7 km
+    rendahan GRV1: Bouguer -70 mGal -> 9.3 km
+    rendahan GRV2: Bouguer -70 mGal -> 9.3 km
+    rendahan GRV3: Bouguer -38 mGal -> 6.8 km
+    rendahan GRV4: Bouguer -57 mGal -> 8.3 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 2 blok (RMSE km tiap blok selatan->utara, batas lintang [-7.3] | gabungan | r | bias tiap blok)
+  rata-rata                 3.2  3.2 | 3.20 | -0.69 | -2.9 +2.9
+  seismik terdekat          2.4  2.0 | 2.16 | 0.24 | -1.6 +0.6
+  lintang saja              1.6  1.3 | 1.43 | 0.69 | -1.0 +0.4
+  Bouguer saja              1.0  1.1 | 1.07 | 0.84 | +0.3 -0.0
+  Bouguer+lintang           1.1  1.1 | 1.08 | 0.83 | +0.3 +0.1
+  inversi level             3.2  1.3 | 2.05 | 0.78 | +2.6 -0.3
+  inversi level+tren        3.5  1.4 | 2.26 | 0.75 | +2.4 +0.4
+  inversi level halus       2.6  1.1 | 1.72 | 0.81 | +2.2 -0.3
+  inversi level+tren halus  2.6  1.3 | 1.80 | 0.80 | +2.1 +0.5
+  inversi level+orde2       3.2  4.5 | 4.17 | 0.23 | +1.5 +2.8
+  inversi level+orde2 halus  2.0  4.4 | 3.82 | 0.15 | +0.9 +2.8
+  blok 1: n=1878, seismik rata-rata 6.8 km, Bouguer -36..20 mGal, r dalam blok (Bouguer, kedalaman) -0.70
+  blok 2: n=4182, seismik rata-rata 3.9 km, Bouguer 3..55 mGal, r dalam blok (Bouguer, kedalaman) -0.64
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -1.9..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 3 blok (RMSE km tiap blok selatan->utara, batas lintang [-7.28 -7.04] | gabungan | r | bias tiap blok)
+  rata-rata                 3.2  1.3  2.6 | 2.49 | -0.74 | -2.8 +0.5 +2.3
+  seismik terdekat          2.4  0.9  2.0 | 1.89 | 0.43 | -1.7 -0.1 +1.1
+  lintang saja              1.7  1.3  1.2 | 1.42 | 0.70 | -1.0 +0.3 -0.2
+  Bouguer saja              1.0  1.1  1.0 | 1.08 | 0.83 | +0.3 -0.1 +0.2
+  Bouguer+lintang           1.1  1.1  1.1 | 1.10 | 0.83 | +0.3 -0.2 +0.4
+  inversi level             3.1  1.8  1.6 | 2.27 | 0.74 | +2.5 -0.6 -0.2
+  inversi level+tren        3.5  2.1  1.7 | 2.51 | 0.72 | +2.4 -0.8 +0.3
+  inversi level halus       2.6  1.0  1.0 | 1.67 | 0.84 | +2.2 -0.4 -0.2
+  inversi level+tren halus  2.6  1.2  1.1 | 1.76 | 0.82 | +2.1 -0.5 +0.6
+  inversi level+orde2       3.2  1.9  1.8 | 2.37 | 0.68 | +1.4 -0.5 +0.5
+  inversi level+orde2 halus  2.0  1.0  1.4 | 1.52 | 0.78 | +1.0 -0.3 +0.9
+  blok 1: n=1970, seismik rata-rata 6.7 km, Bouguer -35..22 mGal, r dalam blok (Bouguer, kedalaman) -0.72
+  blok 2: n=2032, seismik rata-rata 4.5 km, Bouguer 1..41 mGal, r dalam blok (Bouguer, kedalaman) -0.44
+  blok 3: n=2058, seismik rata-rata 3.2 km, Bouguer 28..56 mGal, r dalam blok (Bouguer, kedalaman) -0.54
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -1.9..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 0.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 350 kg/m3, lam 1000.0 km, sisa 10.4 dari 24.1 mGal (varians terjelaskan 82%)
+  maju 3D, regional=level+tren: kontras 150 kg/m3, lam 1000.0 km, sisa 7.5 dari 9.0 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 6.7 dari 8.5 mGal (varians terjelaskan 38%)
+  uji silang 5 blok (RMSE km tiap blok selatan->utara, batas lintang [-7.43 -7.21 -7.08 -6.94] | gabungan | r | bias tiap blok)
+  rata-rata                 3.2  1.8  1.1  2.1  2.3 | 2.20 | -0.73 | -3.0 -0.8 +0.2 +1.3 +2.1
+  seismik terdekat          1.2  1.1  0.6  0.6  1.0 | 0.94 | 0.88 | -0.5 +0.1 -0.1 +0.1 -0.2
+  lintang saja              1.2  1.5  1.1  1.6  1.2 | 1.32 | 0.73 | -0.5 +0.3 +0.0 +0.3 -0.6
+  Bouguer saja              0.9  1.1  1.0  1.4  0.8 | 1.07 | 0.83 | +0.4 +0.1 -0.3 +0.1 -0.1
+  Bouguer+lintang           1.0  1.1  1.0  1.4  0.8 | 1.08 | 0.83 | +0.3 +0.1 -0.3 +0.1 +0.1
+  inversi level             3.1  1.4  2.1  2.1  1.4 | 2.10 | 0.71 | +2.8 -0.1 -0.7 -0.0 -0.7
+  inversi level+tren        3.2  2.2  2.4  2.1  1.5 | 2.35 | 0.68 | +2.4 -0.5 -0.9 -0.0 -0.2
+  inversi level halus       2.2  1.0  0.8  1.1  1.1 | 1.31 | 0.84 | +1.9 +0.0 -0.4 +0.0 -0.7
+  inversi level+tren halus  2.1  1.2  0.9  1.1  0.9 | 1.31 | 0.82 | +1.4 -0.3 -0.5 +0.1 +0.2
+  inversi level+orde2       3.6  2.2  2.4  1.9  1.8 | 2.45 | 0.63 | +0.5 +0.2 -0.4 -0.1 -0.6
+  inversi level+orde2 halus  2.2  1.1  0.8  1.1  1.2 | 1.37 | 0.78 | -0.8 +0.1 -0.2 +0.0 -0.7
+  blok 1: n=1168, seismik rata-rata 7.2 km, Bouguer -36..9 mGal, r dalam blok (Bouguer, kedalaman) -0.63
+  blok 2: n=1222, seismik rata-rata 5.4 km, Bouguer -17..30 mGal, r dalam blok (Bouguer, kedalaman) -0.78
+  blok 3: n=1174, seismik rata-rata 4.6 km, Bouguer 4..37 mGal, r dalam blok (Bouguer, kedalaman) -0.38
+  blok 4: n=1212, seismik rata-rata 3.7 km, Bouguer 26..46 mGal, r dalam blok (Bouguer, kedalaman) -0.62
+  blok 5: n=1284, seismik rata-rata 3.1 km, Bouguer 30..56 mGal, r dalam blok (Bouguer, kedalaman) -0.62
+  regresi: kedalaman = 6.09 -0.0669*Bouguer (km, mGal); rentang Bouguer latih -38..57 mGal; galat uji silang P5..P95 -2.0..+1.8 km
+    rendahan GRV1: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV2: Bouguer -40 mGal -> 8.8 km
+    rendahan GRV3: Bouguer -8 mGal -> 6.6 km
+    rendahan GRV4: Bouguer -28 mGal -> 8.0 km
+tapis Gauss 4.0 km, geser peta [0.0, 0.0] km, skala kedalaman 1.0, upward continuation 20.0 km; korelasi Bouguer-kedalaman -0.84
+  maju 3D, regional=level: kontras 400 kg/m3, lam 1000.0 km, sisa 9.6 dari 15.6 mGal (varians terjelaskan 62%)
+  maju 3D, regional=level+tren: kontras 200 kg/m3, lam 1000.0 km, sisa 6.5 dari 7.7 mGal (varians terjelaskan 30%)
+  maju 3D, regional=level+orde2: kontras 200 kg/m3, lam 1000.0 km, sisa 5.4 dari 6.9 mGal (varians terjelaskan 38%)
+  uji silang 2 blok (RMSE km tiap blok selatan->utara, batas lintang [-7.3] | gabungan | r | bias tiap blok)
+  rata-rata                 3.2  3.2 | 3.20 | -0.69 | -2.9 +2.9
+  seismik terdekat          2.4  2.0 | 2.16 | 0.24 | -1.6 +0.6
+  lintang saja              1.6  1.3 | 1.43 | 0.69 | -1.0 +0.4
+  Bouguer saja              1.4  1.2 | 1.29 | 0.82 | +0.9 +0.5
+  Bouguer+lintang           1.5  1.7 | 1.61 | 0.79 | +1.0 +1.1
+  inversi level             3.6  2.3 | 2.80 | 0.77 | +3.3 -2.0
+  inversi level+tren        3.5  5.3 | 4.78 | 0.38 | +2.7 +4.9
+  inversi level halus       3.1  1.3 | 2.05 | 0.80 | +2.9 -0.6
+  inversi level+tren halus  2.8  5.1 | 4.51 | 0.33 | +2.4 +4.8
+  inversi level+orde2       3.0  6.5 | 5.65 | 0.06 | +1.5 +6.1
+  inversi level+orde2 halus  1.8  6.4 | 5.38 | -0.12 | +1.1 +6.0
+  blok 1: n=1878, seismik rata-rata 6.8 km, Bouguer -50..-2 mGal, r dalam blok (Bouguer, kedalaman) -0.73
+  blok 2: n=4182, seismik rata-rata 3.9 km, Bouguer -16..14 mGal, r dalam blok (Bouguer, kedalaman) -0.66
+  regresi: kedalaman = 4.02 -0.1040*Bouguer (km, mGal); rentang Bouguer latih -51..16 mGal; galat uji silang P5..P95 -1.5..+2.3 km
+    rendahan GRV1: Bouguer -52 mGal -> 9.4 km
+    rendahan GRV2: Bouguer -54 mGal -> 9.6 km
+    rendahan GRV3: Bouguer -26 mGal -> 6.7 km
+    rendahan GRV4: Bouguer -43 mGal -> 8.5 km

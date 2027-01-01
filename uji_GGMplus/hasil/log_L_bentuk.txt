@@ -1,0 +1,18 @@
+zona Kendeng disisihkan, 1878 sel
+Seismic  rata 6.76 km | terdalam 8.85 | luas >8 km 24% | >9 km 0% | volume sedimen 28580 km3 | r thd seismik 1.00
+a        rata 9.01 km | terdalam 11.00 | luas >8 km 73% | >9 km 58% | volume sedimen 38052 km3 | r thd seismik 0.71
+b        rata 8.35 km | terdalam 10.99 | luas >8 km 59% | >9 km 39% | volume sedimen 35294 km3 | r thd seismik 0.71
+c        rata 6.98 km | terdalam 9.50 | luas >8 km 24% | >9 km 5% | volume sedimen 29500 km3 | r thd seismik 0.73
+persentil galat 5/95: -2.00 1.86 ; Bouguer terendah sel kalibrasi -37.7
+pelana L1-L2: bujur 111.21 lintang -7.34 kedalaman 7.0 km Bouguer -14
+pelana L2-L3: bujur 111.75 lintang -7.48 kedalaman 6.6 km Bouguer -8
+pelana L3-L4: bujur 112.46 lintang -7.43 kedalaman 6.6 km Bouguer -8
+L1: Bouguer -59; seismik nan; di titik 10.0 km; terdalam pada bujur itu 10.0 km di -7.40; 7.0 LS 3.1; lereng utara maks 272 m/km di -7.24; lereng selatan maks 338 m/km di -7.59; topografi maks 202 m
+L2: Bouguer -43; seismik nan; di titik 9.0 km; terdalam pada bujur itu 9.0 km di -7.48; 7.0 LS 4.1; lereng utara maks 179 m/km di -7.31; lereng selatan maks 229 m/km di -7.73; topografi maks 173 m
+L3: Bouguer -38; seismik 8.5; di titik 8.6 km; terdalam pada bujur itu 8.6 km di -7.59; 7.0 LS 3.8; lereng utara maks 186 m/km di -7.42; lereng selatan maks 184 m/km di -7.74; topografi maks 164 m
+L4: Bouguer -34; seismik 7.5; di titik 8.4 km; terdalam pada bujur itu 8.4 km di -7.58; 7.0 LS 3.1; lereng utara maks 92 m/km di -7.17; lereng selatan maks 175 m/km di -7.74; topografi maks 144 m
+minimum Bouguer setempat: 112.07 -7.59 -38 mGal, regresi 8.6 km, di dalam peta seismik
+minimum Bouguer setempat: 112.98 -7.58 -34 mGal, regresi 8.4 km, di dalam peta seismik
+minimum Bouguer setempat: 111.47 -7.48 -43 mGal, regresi 9.0 km, di luar peta seismik
+minimum Bouguer setempat: 110.85 -7.40 -59 mGal, regresi 10.0 km, di luar peta seismik
+minimum Bouguer setempat: 113.15 -7.38 -22 mGal, regresi 7.5 km, di dalam peta seismik

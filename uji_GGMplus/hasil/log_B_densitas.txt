@@ -1,0 +1,9 @@
+uji sintetis: lempeng -4.18 mGal (teori -4.19); galat inversi maks 0.00 km
+kedalaman basement P5-P50-P95 (km); bebas = tanpa titik ikat; ikat = kedalaman tinggian diasumsikan 2,2 +-0,2 km
+   GRV1 densitas: jenuh di 18 km 249, misfit>=3 mGal 103 (median 2.7); r0*lam lolos/jenuh 5272/4567
+   GRV2 densitas: jenuh di 18 km 188, misfit>=3 mGal 47 (median 2.4); r0*lam lolos/jenuh 4865/4408
+GRV2 densitas n= 60/250: rendahan lat -7.47 (-44 mGal) 6.2-9.4-14.7 | tinggian lat -6.96 (33) 1.8-2.1-2.4 | selisih [ 4.2  7.1 12.8]
+   GRV3 densitas: jenuh di 18 km 10, misfit>=3 mGal 1 (median 1.5); r0*lam lolos/jenuh 4561/4047
+GRV3 densitas n=240/250: rendahan lat -7.48 (-10 mGal) 4.5-6.7-10.8 | tinggian lat -6.96 (38) 1.9-2.2-2.5 | selisih [2.5 4.6 8.6]
+   GRV4 densitas: jenuh di 18 km 139, misfit>=3 mGal 159 (median 3.3); r0*lam lolos/jenuh 4644/4373
+GRV4 densitas n= 80/250: rendahan lat -7.56 (-32 mGal) 6.4-9.0-14.1 | tinggian lat -6.96 (36) 1.8-2.1-2.5 | selisih [ 4.4  6.8 12.2]

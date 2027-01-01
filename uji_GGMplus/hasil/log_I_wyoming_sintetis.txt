@@ -1,0 +1,60 @@
+
+buatan, kontras seragam 400 ulangan 1
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.93 -0.90 | 400 0.94/+0.3 | 400 0.94/+0.3 | 420 0.96/+0.4 | 1.00/+0.4 | 0.91/+0.4 | 2.13/+0.8
+Wind River   | -0.92 -0.93 | 400 1.04/-0.1 | 400 1.04/-0.1 | 420 1.07/-0.1 | 1.14/-0.1 | 0.75/+0.1 | 2.56/-0.0
+Powder River | -0.93 -0.91 | 400 0.87/-0.6 | 400 0.87/-0.6 | 396 0.89/-0.7 | 0.87/-0.6 | 0.82/-0.6 | 1.75/+1.1
+Green River  | -0.88 -0.90 | 400 0.93/+0.3 | 400 0.93/+0.3 | 393 0.97/+0.4 | 1.08/+0.6 | 0.97/+0.5 | 3.24/-2.5
+gabungan RMSE: (a) 0.93 (b) 0.93 (c) 0.95 | regresi 1.00 | ITRESC penuh 0.88 | rata-rata 2.50
+(c) terbaik di 0/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG
+
+buatan, kontras seragam 400 ulangan 2
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.92 -0.91 | 350 0.97/-0.0 | 400 0.88/+0.0 | 391 0.89/+0.0 | 0.87/+0.0 | 0.82/+0.1 | 2.21/+0.6
+Wind River   | -0.93 -0.91 | 400 1.38/+0.8 | 400 1.38/+0.8 | 395 1.39/+0.8 | 1.34/+0.8 | 1.36/+1.0 | 2.49/+0.2
+Powder River | -0.92 -0.89 | 400 0.69/+0.1 | 400 0.69/+0.1 | 390 0.70/+0.1 | 0.69/+0.0 | 0.67/+0.1 | 1.95/+1.3
+Green River  | -0.88 -0.90 | 400 1.19/-0.8 | 400 1.19/-0.8 | 406 1.21/-0.8 | 1.11/-0.6 | 1.03/-0.7 | 3.37/-2.6
+gabungan RMSE: (a) 1.02 (b) 1.01 (c) 1.02 | regresi 0.97 | ITRESC penuh 0.93 | rata-rata 2.61
+(c) terbaik di 0/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG
+
+buatan, kontras seragam 400 ulangan 3
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.92 -0.93 | 400 1.02/-0.7 | 400 1.02/-0.7 | 394 1.03/-0.7 | 1.02/-0.7 | 0.87/-0.6 | 2.13/+0.7
+Wind River   | -0.93 -0.89 | 400 1.16/+0.1 | 400 1.16/+0.1 | 398 1.16/+0.1 | 1.16/+0.1 | 0.89/+0.3 | 2.45/+0.0
+Powder River | -0.92 -0.88 | 400 0.74/+0.2 | 400 0.74/+0.2 | 397 0.74/+0.2 | 0.73/+0.3 | 0.74/+0.3 | 1.79/+1.1
+Green River  | -0.87 -0.88 | 400 1.06/-0.4 | 400 1.06/-0.4 | 400 1.06/-0.4 | 1.02/-0.1 | 0.89/-0.2 | 3.26/-2.5
+gabungan RMSE: (a) 0.96 (b) 0.96 (c) 0.96 | regresi 0.94 | ITRESC penuh 0.83 | rata-rata 2.50
+(c) terbaik di 3/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG
+
+buatan, kontras beragam 400+-80 ulangan 1
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.87 -0.83 | 500 1.58/-0.8 | 600 1.56/-0.5 | 548 1.56/-0.6 | 1.56/-0.6 | 1.48/-0.5 | 2.13/+0.8
+Wind River   | -0.88 -0.92 | 500 2.17/-1.4 | 600 2.15/-1.2 | 545 2.16/-1.3 | 2.16/-1.2 | 1.96/-1.1 | 2.56/-0.0
+Powder River | -0.85 -0.90 | 500 0.77/-0.4 | 600 0.71/-0.2 | 544 0.73/-0.3 | 0.70/-0.3 | 0.66/-0.3 | 1.75/+1.1
+Green River  | -0.81 -0.77 | 300 3.44/+2.5 | 400 2.09/+1.3 | 369 2.46/+1.6 | 2.54/+1.8 | 2.53/+1.7 | 3.24/-2.5
+gabungan RMSE: (a) 2.28 (b) 1.61 (c) 1.78 | regresi 1.82 | ITRESC penuh 1.77 | rata-rata 2.50
+(c) terbaik di 0/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG
+
+buatan, kontras beragam 400+-80 ulangan 2
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.85 -0.88 | 300 1.24/+0.4 | 400 1.08/+0.4 | 387 1.08/+0.4 | 1.12/+0.4 | 1.03/+0.5 | 2.21/+0.6
+Wind River   | -0.88 -0.90 | 300 2.79/+2.4 | 400 2.12/+1.8 | 374 2.24/+1.9 | 2.17/+1.9 | 2.29/+2.1 | 2.49/+0.2
+Powder River | -0.89 -0.67 | 300 1.95/-1.6 | 350 1.67/-1.2 | 349 1.68/-1.2 | 1.70/-1.2 | 1.63/-1.2 | 1.95/+1.3
+Green River  | -0.70 -0.90 | 300 1.06/-0.0 | 500 1.55/-1.1 | 486 1.50/-1.1 | 1.40/-0.9 | 1.36/-1.0 | 3.37/-2.6
+gabungan RMSE: (a) 1.76 (b) 1.63 (c) 1.63 | regresi 1.60 | ITRESC penuh 1.58 | rata-rata 2.61
+(c) terbaik di 1/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG
+
+buatan, kontras beragam 400+-80 ulangan 3
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.88 -0.93 | 400 1.46/-1.2 | 500 1.31/-0.8 | 503 1.31/-0.8 | 1.30/-0.8 | 1.17/-0.7 | 2.13/+0.7
+Wind River   | -0.88 -0.88 | 400 1.35/+0.6 | 500 1.29/+0.4 | 510 1.29/+0.4 | 1.34/+0.4 | 1.07/+0.6 | 2.45/+0.0
+Powder River | -0.88 -0.76 | 500 1.01/-0.4 | 500 1.01/-0.4 | 489 1.02/-0.5 | 1.00/-0.4 | 0.98/-0.4 | 1.79/+1.1
+Green River  | -0.81 -0.89 | 350 2.16/+1.7 | 500 0.93/+0.4 | 430 1.28/+0.9 | 1.44/+1.1 | 1.33/+1.0 | 3.26/-2.5
+gabungan RMSE: (a) 1.59 (b) 1.07 (c) 1.19 | regresi 1.25 | ITRESC penuh 1.15 | rata-rata 2.50
+(c) terbaik di 1/4 cekungan; gabungan bukan terbaik; syarat korelasi <= -0,5 di 4/4 pembagian
+TIDAK DIDUKUNG

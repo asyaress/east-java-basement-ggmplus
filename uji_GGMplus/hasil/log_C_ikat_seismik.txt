@@ -1,0 +1,17 @@
+uji sintetis: lempeng -4.18 mGal (teori -4.19); galat inversi maks 0.00 km
+kedalaman basement P5-P50-P95 (km); bebas = tanpa titik ikat; ikat = kedalaman tinggian diasumsikan 2,2 +-0,2 km
+cek peta vs sumur (lokasi sumur = perkiraan dari nama desa): Kujung-1 TD 1,28 km -> peta 2.8; Dander-1 TD 3,24 km -> peta 3.2
+GRV1: peta seismik mencakup 40 km, lat -7.17..-6.81; di tinggian 2.7 km; di rendahan (-7.38) nan km; maks 4.5
+GRV2: peta seismik mencakup 38 km, lat -7.27..-6.93; di tinggian 4.7 km; di rendahan (-7.47) nan km; maks 5.0
+GRV3: peta seismik mencakup 77 km, lat -7.37..-6.69; di tinggian 4.1 km; di rendahan (-7.48) nan km; maks 4.7
+GRV4: peta seismik mencakup 91 km, lat -7.60..-6.79; di tinggian 2.1 km; di rendahan (-7.56) 8.1 km; maks 8.5
+
+P5-P50-P95 di rendahan (km). A = ikat di tinggian saja (peta +-15%)
+GRV1 A n= 58:  8.7-12.0-16.3 | dalam cakupan seismik: 90% titik di dalam P5-P95, selisih median(gravitasi-seismik) +0.0 km, RMS 0.5
+GRV2 A n=  4:  7.2- 7.7- 8.3 | dalam cakupan seismik: 3% titik di dalam P5-P95, selisih median(gravitasi-seismik) -1.6 km, RMS 1.6
+GRV3 A n=100:  5.6- 8.1-12.0 | dalam cakupan seismik: 71% titik di dalam P5-P95, selisih median(gravitasi-seismik) -0.4 km, RMS 0.9
+GRV4 A n=178:  4.5- 6.9-12.7 | dalam cakupan seismik: 15% titik di dalam P5-P95, selisih median(gravitasi-seismik) -2.5 km, RMS 2.9
+GRV4 B + ikat rendahan 8.1 km +-15%: lolos 48; r0*lam  3.5- 6.0- 8.2 (sebelum  4.1- 6.6- 9.1)
+GRV1 C densitas dari GRV4 n= 49:  8.4-12.6-16.7  (lebar P5-P95 8.4 vs A 7.6)
+GRV2 C densitas dari GRV4: lolos hanya 6
+GRV3 C densitas dari GRV4 n=114:  6.1- 8.2-12.0  (lebar P5-P95 5.9 vs A 6.4)

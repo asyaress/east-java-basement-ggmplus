@@ -1,0 +1,42 @@
+== tapis 4 km (dasar)
+batas -7.2: kontras utara 191 [147..239] (38 blok) | Kendeng 341 [292..395] (31 blok) | selisih +150 [78..223] | peluang Kendeng lebih besar 1.00
+batas -7.3: kontras utara 223 [177..267] (47 blok) | Kendeng 305 [234..376] (21 blok) | selisih +82 [-6..166] | peluang Kendeng lebih besar 0.94
+batas -7.4: kontras utara 265 [224..305] (47 blok) | Kendeng 249 [145..346] (19 blok) | selisih -16 [-126..88] | peluang Kendeng lebih besar 0.38
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.3: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.4: utara 400, Kendeng 400, selisih semu -0 [-0..-0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 327, Kendeng 363, selisih semu +36 [-48..119] | batas -7.3: utara 336, Kendeng 346, selisih semu +10 [-77..105] | batas -7.4: utara 349, Kendeng 330, selisih semu -19 [-117..88]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 272, Kendeng 329, selisih semu +57 [-37..158] | batas -7.3: utara 284, Kendeng 306, selisih semu +22 [-73..109] | batas -7.4: utara 306, Kendeng 280, selisih semu -26 [-146..78]
+== skala kedalaman 0,85
+batas -7.2: kontras utara 216 [165..270] (38 blok) | Kendeng 384 [329..445] (31 blok) | selisih +168 [87..250] | peluang Kendeng lebih besar 1.00
+batas -7.3: kontras utara 253 [198..304] (47 blok) | Kendeng 340 [261..419] (21 blok) | selisih +87 [-10..181] | peluang Kendeng lebih besar 0.93
+batas -7.4: kontras utara 301 [253..347] (47 blok) | Kendeng 278 [163..387] (19 blok) | selisih -23 [-143..95] | peluang Kendeng lebih besar 0.36
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu +0 [0..0] | batas -7.3: utara 400, Kendeng 400, selisih semu +0 [0..0] | batas -7.4: utara 400, Kendeng 400, selisih semu -0 [-0..-0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 303, Kendeng 348, selisih semu +44 [-46..136] | batas -7.3: utara 313, Kendeng 327, selisih semu +14 [-72..123] | batas -7.4: utara 330, Kendeng 306, selisih semu -24 [-127..83]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 239, Kendeng 304, selisih semu +65 [-17..156] | batas -7.3: utara 251, Kendeng 277, selisih semu +26 [-67..113] | batas -7.4: utara 276, Kendeng 243, selisih semu -34 [-169..80]
+== skala kedalaman 1,15
+batas -7.2: kontras utara 173 [133..215] (38 blok) | Kendeng 310 [265..360] (31 blok) | selisih +137 [72..204] | peluang Kendeng lebih besar 1.00
+batas -7.3: kontras utara 201 [159..240] (47 blok) | Kendeng 279 [215..345] (21 blok) | selisih +78 [-1..156] | peluang Kendeng lebih besar 0.95
+batas -7.4: kontras utara 238 [202..274] (47 blok) | Kendeng 227 [133..317] (19 blok) | selisih -10 [-113..84] | peluang Kendeng lebih besar 0.41
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu +0 [0..0] | batas -7.3: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.4: utara 400, Kendeng 400, selisih semu -0 [-0..-0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 344, Kendeng 373, selisih semu +29 [-47..108] | batas -7.3: utara 351, Kendeng 359, selisih semu +8 [-75..98] | batas -7.4: utara 362, Kendeng 348, selisih semu -15 [-112..90]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 298, Kendeng 348, selisih semu +51 [-44..149] | batas -7.3: utara 310, Kendeng 330, selisih semu +21 [-73..108] | batas -7.4: utara 328, Kendeng 312, selisih semu -16 [-137..85]
+== peta digeser y +3 km
+batas -7.2: kontras utara 187 [146..233] (38 blok) | Kendeng 350 [297..406] (28 blok) | selisih +162 [93..235] | peluang Kendeng lebih besar 1.00
+batas -7.3: kontras utara 213 [176..253] (48 blok) | Kendeng 304 [201..384] (20 blok) | selisih +91 [-22..176] | peluang Kendeng lebih besar 0.91
+batas -7.4: kontras utara 255 [215..294] (48 blok) | Kendeng 211 [86..321] (17 blok) | selisih -44 [-173..76] | peluang Kendeng lebih besar 0.24
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.3: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.4: utara 400, Kendeng 400, selisih semu +0 [0..0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 329, Kendeng 362, selisih semu +33 [-53..113] | batas -7.3: utara 341, Kendeng 343, selisih semu +3 [-80..98] | batas -7.4: utara 354, Kendeng 347, selisih semu -7 [-123..131]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 272, Kendeng 324, selisih semu +52 [-47..151] | batas -7.3: utara 290, Kendeng 298, selisih semu +8 [-97..125] | batas -7.4: utara 310, Kendeng 296, selisih semu -13 [-141..132]
+== peta digeser y -3 km
+batas -7.2: kontras utara 189 [140..235] (38 blok) | Kendeng 321 [267..383] (31 blok) | selisih +132 [58..214] | peluang Kendeng lebih besar 1.00
+batas -7.3: kontras utara 228 [179..278] (45 blok) | Kendeng 282 [218..353] (22 blok) | selisih +54 [-28..141] | peluang Kendeng lebih besar 0.83
+batas -7.4: kontras utara 271 [222..316] (46 blok) | Kendeng 256 [145..348] (20 blok) | selisih -15 [-133..93] | peluang Kendeng lebih besar 0.38
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu +0 [0..0] | batas -7.3: utara 400, Kendeng 400, selisih semu +0 [0..0] | batas -7.4: utara 400, Kendeng 400, selisih semu -0 [-0..-0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 323, Kendeng 367, selisih semu +43 [-49..132] | batas -7.3: utara 329, Kendeng 357, selisih semu +28 [-66..121] | batas -7.4: utara 343, Kendeng 334, selisih semu -9 [-117..108]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 271, Kendeng 329, selisih semu +58 [-35..154] | batas -7.3: utara 277, Kendeng 315, selisih semu +38 [-51..143] | batas -7.4: utara 297, Kendeng 276, selisih semu -21 [-134..89]
+== tapis 8 km
+batas -7.2: kontras utara 200 [144..257] (38 blok) | Kendeng 309 [261..358] (31 blok) | selisih +109 [34..185] | peluang Kendeng lebih besar 0.99
+batas -7.3: kontras utara 233 [181..280] (47 blok) | Kendeng 267 [198..329] (21 blok) | selisih +34 [-54..111] | peluang Kendeng lebih besar 0.73
+batas -7.4: kontras utara 273 [233..314] (47 blok) | Kendeng 200 [103..288] (19 blok) | selisih -72 [-177..21] | peluang Kendeng lebih besar 0.10
+kontrol galat seismik 0.0 km, kontras seragam 400: batas -7.2: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.3: utara 400, Kendeng 400, selisih semu -0 [-0..-0] | batas -7.4: utara 400, Kendeng 400, selisih semu -0 [-0..-0]
+kontrol galat seismik 0.7 km, kontras seragam 400: batas -7.2: utara 332, Kendeng 366, selisih semu +34 [-52..119] | batas -7.3: utara 344, Kendeng 349, selisih semu +5 [-83..97] | batas -7.4: utara 357, Kendeng 336, selisih semu -21 [-123..88]
+kontrol galat seismik 1.0 km, kontras seragam 400: batas -7.2: utara 280, Kendeng 336, selisih semu +56 [-49..163] | batas -7.3: utara 298, Kendeng 313, selisih semu +15 [-90..111] | batas -7.4: utara 319, Kendeng 292, selisih semu -27 [-160..71]

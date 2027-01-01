@@ -1,0 +1,25 @@
+uji sintetis: lempeng -4.18 mGal (teori -4.19); galat inversi maks 0.00 km
+kedalaman basement P5-P50-P95 (km); bebas = tanpa titik ikat; ikat = kedalaman tinggian diasumsikan 2,2 +-0,2 km
+   GRV1 bebas: jenuh di 18 km 211, misfit>=3 mGal 133 (median 3.2); r0*lam lolos/jenuh 7157/3933
+GRV1 bebas n= 39/250: rendahan lat -7.38 (-45 mGal) 6.7-11.3-16.9 | tinggian lat -6.99 (46) 0.9-1.5-2.9 | selisih [ 5.8  9.7 15. ]
+   GRV1 ikat: jenuh di 18 km 215, misfit>=3 mGal 130 (median 3.2); r0*lam lolos/jenuh 7504/4151
+GRV1 ikat  n= 35/250: rendahan lat -7.38 (-45 mGal) 7.7-12.7-16.8 | tinggian lat -6.99 (46) 1.9-2.2-2.5 | selisih [ 5.6 10.9 14.5]
+   GRV1 densitas: jenuh di 18 km 248, misfit>=3 mGal 111 (median 2.8); r0*lam lolos/jenuh 5169/4513
+   GRV2 bebas: jenuh di 18 km 151, misfit>=3 mGal 107 (median 2.7); r0*lam lolos/jenuh 6411/3619
+GRV2 bebas n= 91/250: rendahan lat -7.47 (-44 mGal) 4.7-7.2-10.8 | tinggian lat -6.96 (33) 0.9-1.7-3.0 | selisih [3.4 5.1 8.4]
+   GRV2 ikat: jenuh di 18 km 158, misfit>=3 mGal 101 (median 2.5); r0*lam lolos/jenuh 6440/3435
+GRV2 ikat  n= 89/250: rendahan lat -7.47 (-44 mGal) 5.8-8.1-12.8 | tinggian lat -6.96 (33) 1.8-2.1-2.4 | selisih [ 3.8  6.  10.8]
+   GRV2 densitas: jenuh di 18 km 190, misfit>=3 mGal 63 (median 2.5); r0*lam lolos/jenuh 4792/4445
+GRV2 densitas n= 57/250: rendahan lat -7.47 (-44 mGal) 6.6-9.6-13.3 | tinggian lat -6.96 (33) 1.8-2.1-2.5 | selisih [ 4.6  7.4 11. ]
+   GRV3 bebas: jenuh di 18 km 78, misfit>=3 mGal 37 (median 1.4); r0*lam lolos/jenuh 5446/2643
+GRV3 bebas n=169/250: rendahan lat -7.48 (-10 mGal) 3.3-5.5-10.7 | tinggian lat -6.96 (38) 0.9-2.0-3.3 | selisih [1.9 3.5 7.9]
+   GRV3 ikat: jenuh di 18 km 79, misfit>=3 mGal 33 (median 1.6); r0*lam lolos/jenuh 5130/2643
+GRV3 ikat  n=171/250: rendahan lat -7.48 (-10 mGal) 4.4-6.2-10.2 | tinggian lat -6.96 (38) 1.8-2.1-2.5 | selisih [2.2 4.1 7.8]
+   GRV3 densitas: jenuh di 18 km 8, misfit>=3 mGal 1 (median 1.5); r0*lam lolos/jenuh 4522/4191
+GRV3 densitas n=241/250: rendahan lat -7.48 (-10 mGal) 4.6-6.6-12.9 | tinggian lat -6.96 (38) 1.8-2.2-2.5 | selisih [ 2.4  4.4 10.6]
+   GRV4 bebas: jenuh di 18 km 130, misfit>=3 mGal 152 (median 3.6); r0*lam lolos/jenuh 6380/3308
+GRV4 bebas n= 82/250: rendahan lat -7.56 (-32 mGal) 3.9-6.1-12.0 | tinggian lat -6.96 (36) 0.8-1.5-2.8 | selisih [ 2.4  4.5 10.3]
+   GRV4 ikat: jenuh di 18 km 140, misfit>=3 mGal 173 (median 3.5); r0*lam lolos/jenuh 6359/3400
+GRV4 ikat  n= 73/250: rendahan lat -7.56 (-32 mGal) 5.4-7.4-14.1 | tinggian lat -6.96 (36) 1.8-2.1-2.4 | selisih [ 3.3  5.3 12.1]
+   GRV4 densitas: jenuh di 18 km 140, misfit>=3 mGal 152 (median 3.2); r0*lam lolos/jenuh 4718/4436
+GRV4 densitas n= 83/250: rendahan lat -7.56 (-32 mGal) 6.0-8.6-14.8 | tinggian lat -6.96 (36) 1.8-2.1-2.5 | selisih [ 3.9  6.5 12.6]

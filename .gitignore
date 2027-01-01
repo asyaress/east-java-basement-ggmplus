@@ -1,0 +1,5 @@
+__pycache__/
+*.dg
+*.ga
+uji_GGMplus/hasil/bouguer.npz
+uji_GGMplus/data/wyoming/

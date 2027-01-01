@@ -1,0 +1,18 @@
+uji lempeng 1 km, -100 kg/m3: -4.19 mGal (teori -4.19)
+cakupan uji: 6060 sel (13635 km2), seismik 1.7-8.5 km, simpangan baku 1.9 km
+kedalaman seismik di Kendeng: maks 8.85 km, 6% sel >= 8,5 km
+Kendeng       (a) 250 | batas 11: 2.58/+2.2, 21% sel >= batas-0,2 | batas 15: 3.21/+2.7, 0% sel >= batas-0,2 | batas 19: 3.21/+2.7, 0% sel >= batas-0,2
+Kendeng       (b) 300 | batas 11: 2.02/+1.6, 6% sel >= batas-0,2 | batas 15: 2.17/+1.7, 0% sel >= batas-0,2 | batas 19: 2.17/+1.7, 0% sel >= batas-0,2
+Kendeng       (c) 437 | batas 11: 1.00/+0.2, 0% sel >= batas-0,2 | batas 15: 1.00/+0.2, 0% sel >= batas-0,2 | batas 19: 1.00/+0.2, 0% sel >= batas-0,2
+Bighorn       (a) 350 | batas 14: 1.54/-0.3, 0% sel >= batas-0,2 | batas 18: 1.54/-0.3, 0% sel >= batas-0,2 | batas 22: 1.54/-0.3, 0% sel >= batas-0,2
+Bighorn       (b) 600 | batas 14: 1.39/-0.0, 0% sel >= batas-0,2 | batas 18: 1.39/-0.0, 0% sel >= batas-0,2 | batas 22: 1.39/-0.0, 0% sel >= batas-0,2
+Bighorn       (c) 662 | batas 14: 1.40/+0.0, 0% sel >= batas-0,2 | batas 18: 1.40/+0.0, 0% sel >= batas-0,2 | batas 22: 1.40/+0.0, 0% sel >= batas-0,2
+Wind River    (a) 350 | batas 14: 1.69/+1.0, 0% sel >= batas-0,2 | batas 18: 1.69/+1.0, 0% sel >= batas-0,2 | batas 22: 1.69/+1.0, 0% sel >= batas-0,2
+Wind River    (b) 600 | batas 14: 1.79/+0.5, 0% sel >= batas-0,2 | batas 18: 1.79/+0.5, 0% sel >= batas-0,2 | batas 22: 1.79/+0.5, 0% sel >= batas-0,2
+Wind River    (c) 676 | batas 14: 1.84/+0.5, 0% sel >= batas-0,2 | batas 18: 1.84/+0.5, 0% sel >= batas-0,2 | batas 22: 1.84/+0.5, 0% sel >= batas-0,2
+Powder River  (a) 250 | batas 14: 3.17/-2.9, 0% sel >= batas-0,2 | batas 18: 3.17/-2.9, 0% sel >= batas-0,2 | batas 22: 3.17/-2.9, 0% sel >= batas-0,2
+Powder River  (b) 400 | batas 14: 2.48/-2.2, 0% sel >= batas-0,2 | batas 18: 2.48/-2.2, 0% sel >= batas-0,2 | batas 22: 2.48/-2.2, 0% sel >= batas-0,2
+Powder River  (c) 465 | batas 14: 2.21/-1.9, 0% sel >= batas-0,2 | batas 18: 2.21/-1.9, 0% sel >= batas-0,2 | batas 22: 2.21/-1.9, 0% sel >= batas-0,2
+Green River   (a) 300 | batas 14: 2.74/+2.3, 0% sel >= batas-0,2 | batas 18: 2.74/+2.3, 0% sel >= batas-0,2 | batas 22: 2.74/+2.3, 0% sel >= batas-0,2
+Green River   (b) 800 | batas 14: 1.92/-0.8, 0% sel >= batas-0,2 | batas 18: 1.92/-0.8, 0% sel >= batas-0,2 | batas 22: 1.92/-0.8, 0% sel >= batas-0,2
+Green River   (c) 1133 | batas 14: 2.26/-1.4, 0% sel >= batas-0,2 | batas 18: 2.26/-1.4, 0% sel >= batas-0,2 | batas 22: 2.26/-1.4, 0% sel >= batas-0,2

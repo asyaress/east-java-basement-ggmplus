@@ -1,0 +1,12 @@
+undulasi N -69.4..54.7 m; sisa thd muka tanah: rms 18.4 m, maks 178 m (1 m = 0,1 mGal)
+Bouguer -286..-85 mGal; koreksi medan maks 1956
+
+gravitasi asli | tapis 4.0 km | bidang miring tidak
+cekungan | r latih, r uji | (a) gravitasi | (b) kedalaman | (c) ITRESC : kontras RMSE/bias | regresi | ITRESC penuh | rata-rata
+Bighorn      | -0.65 -0.68 | 350 1.54/-0.3 | 600 1.39/-0.0 | 663 1.40/+0.1 | 1.43/+0.1 | 1.38/+0.1 | 2.04/+0.7
+Wind River   | -0.65 -0.85 | 350 1.69/+1.1 | 600 1.80/+0.5 | 677 1.84/+0.5 | 1.94/+0.5 | 1.79/+0.6 | 2.41/-0.1
+Powder River | -0.70 -0.71 | 250 3.17/-2.9 | 400 2.48/-2.2 | 467 2.20/-1.9 | 2.33/-2.1 | 2.10/-1.8 | 1.81/+1.2
+Green River  | -0.45 -0.70 | 300 2.75/+2.3 | 800 1.92/-0.8 | 1133 2.26/-1.4 | 2.22/-1.2 | 2.21/-1.3 | 3.23/-2.5
+gabungan RMSE: (a) 2.69 (b) 2.09 (c) 2.08 | regresi 2.14 | ITRESC penuh 2.01 | rata-rata 2.48
+(c) terbaik di 1/4 cekungan; gabungan terbaik; syarat korelasi <= -0,5 di 3/4 pembagian
+TIDAK DIDUKUNG
